@@ -1,0 +1,18 @@
+.Header {
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  font-family: "Aesop", sans-serif;
+}
+
+.Header h1 {
+  color: var(--color-denim-15);
+  font-weight: 900;
+  font-size: 32px;
+  margin: 16px 0;
+  font-family: "Aesop", sans-serif;
+}
+
+.logo path {
+  fill: var(--color-coral-55);
+}

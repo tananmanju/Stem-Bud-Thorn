@@ -1,0 +1,84 @@
+.SingleApplication {
+  display: grid;
+  grid-template-columns: 15% 15% auto 15% 15% 15%;
+  padding: 24px;
+  background-color: #f8f9fa;
+  box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #e9ecef;
+  font-family: "Aesop", sans-serif;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .SingleApplication {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+  
+  .cell {
+    border-right: none;
+    border-bottom: 1px solid #e9ecef;
+    padding: 8px 0;
+  }
+  
+  .cell:last-child {
+    border-bottom: none;
+  }
+  
+  .cell sub {
+    text-align: left;
+    margin-bottom: 4px;
+  }
+}
+
+.cell {
+  text-align: left;
+  border-right: 1px solid #e9ecef;
+  padding: 0 15px;
+  color: #0C2340;
+  font-weight: 700;
+}
+
+.cell:last-child {
+  border-right: none;
+}
+
+.cell sub {
+  display: block;
+  font-family: Aesop;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  color: #737373;
+  margin-bottom: 8px;
+}
+
+.cell > *:not(sub) {
+  font-family: Aesop;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: var(--color-london-10);
+}
+
+.cell .emailLink {
+  color: #007bff !important;
+  text-decoration: none;
+  font-family: Aesop;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+}
+
+.emailLink:hover {
+  text-decoration: underline;
+}
